@@ -1,0 +1,1355 @@
+fileFormatVersion: 2
+guid: db3ccaa5b768f4f4a991af8ddbfd0430
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -722409632759364776
+    second: purple_orb_0
+  - first:
+      213: -7183222916466602799
+    second: purple_orb_1
+  - first:
+      213: -1476413003807692520
+    second: purple_orb_2
+  - first:
+      213: 8721333301609395953
+    second: purple_orb_3
+  - first:
+      213: 1807517093888054336
+    second: purple_orb_4
+  - first:
+      213: -3715562665625445778
+    second: purple_orb_5
+  - first:
+      213: -4975706462717194411
+    second: purple_orb_6
+  - first:
+      213: 5671116625736705877
+    second: purple_orb_7
+  - first:
+      213: 8237798051097449357
+    second: purple_orb_8
+  - first:
+      213: 4147489852099636456
+    second: purple_orb_9
+  - first:
+      213: -5151494030419092616
+    second: purple_orb_10
+  - first:
+      213: 914216707089648619
+    second: purple_orb_11
+  - first:
+      213: -4375017057287869779
+    second: purple_orb_12
+  - first:
+      213: -3113230907396583200
+    second: purple_orb_13
+  - first:
+      213: -590352842809534736
+    second: purple_orb_14
+  - first:
+      213: 8925305786604554246
+    second: purple_orb_15
+  - first:
+      213: -4027473171787723400
+    second: purple_orb_16
+  - first:
+      213: -7886237101212293362
+    second: purple_orb_17
+  - first:
+      213: -6691611702377484539
+    second: purple_orb_18
+  - first:
+      213: -6920337102769165768
+    second: purple_orb_19
+  - first:
+      213: 5801175301409264168
+    second: purple_orb_20
+  - first:
+      213: -4758989317642447083
+    second: purple_orb_21
+  - first:
+      213: -2268418288475791432
+    second: purple_orb_22
+  - first:
+      213: -3398673514014847208
+    second: purple_orb_23
+  - first:
+      213: 6698860456158092922
+    second: purple_orb_24
+  - first:
+      213: -7482881123995285560
+    second: purple_orb_25
+  - first:
+      213: 5363422071132663322
+    second: purple_orb_26
+  - first:
+      213: -9034262190173119911
+    second: purple_orb_27
+  - first:
+      213: -4897212481826427730
+    second: purple_orb_28
+  - first:
+      213: 8727687702074388653
+    second: purple_orb_29
+  - first:
+      213: -4662251983143997222
+    second: purple_orb_30
+  - first:
+      213: 8359707423293675871
+    second: purple_orb_31
+  - first:
+      213: 3266975940684809447
+    second: purple_orb_32
+  - first:
+      213: 3043938873896960691
+    second: purple_orb_33
+  - first:
+      213: -926328413903596226
+    second: purple_orb_34
+  - first:
+      213: -4711118134085351853
+    second: purple_orb_35
+  - first:
+      213: -6328080044298034806
+    second: purple_orb_36
+  - first:
+      213: 1396551843100419916
+    second: purple_orb_37
+  - first:
+      213: -6840215826983032000
+    second: purple_orb_38
+  - first:
+      213: 2880707513206034271
+    second: purple_orb_39
+  - first:
+      213: -7101137084964417218
+    second: purple_orb_40
+  - first:
+      213: -1834503136113643164
+    second: purple_orb_41
+  - first:
+      213: -78433517268394520
+    second: purple_orb_42
+  - first:
+      213: 5237024636082507957
+    second: purple_orb_43
+  - first:
+      213: 7332702267413948215
+    second: purple_orb_44
+  - first:
+      213: 8170355252454264774
+    second: purple_orb_45
+  - first:
+      213: -8347581376161139463
+    second: purple_orb_46
+  - first:
+      213: 2103740269668485222
+    second: purple_orb_47
+  - first:
+      213: -4466170577742487980
+    second: purple_orb_48
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: purple_orb_0
+      rect:
+        serializedVersion: 2
+        x: 11
+        y: 579
+        width: 366
+        height: 432
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 853ce09344c79f5f0800000000000000
+      internalID: -722409632759364776
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_1
+      rect:
+        serializedVersion: 2
+        x: 267
+        y: 943
+        width: 99
+        height: 76
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1dc0099d0d0105c90800000000000000
+      internalID: -7183222916466602799
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_2
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 0
+        width: 645
+        height: 1019
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8196646023ab28be0800000000000000
+      internalID: -1476413003807692520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_3
+      rect:
+        serializedVersion: 2
+        x: 700
+        y: 929
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1f676322e66680970800000000000000
+      internalID: 8721333301609395953
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_4
+      rect:
+        serializedVersion: 2
+        x: 352
+        y: 902
+        width: 30
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 044d4a26837951910800000000000000
+      internalID: 1807517093888054336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_5
+      rect:
+        serializedVersion: 2
+        x: 642
+        y: 873
+        width: 29
+        height: 35
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e6a11b6017baf6cc0800000000000000
+      internalID: -3715562665625445778
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_6
+      rect:
+        serializedVersion: 2
+        x: 87
+        y: 831
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55f4027a55db2fab0800000000000000
+      internalID: -4975706462717194411
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_7
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 805
+        width: 30
+        height: 36
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 55729d4368ad3be40800000000000000
+      internalID: 5671116625736705877
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_8
+      rect:
+        serializedVersion: 2
+        x: 925
+        y: 823
+        width: 12
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d8391178ea9825270800000000000000
+      internalID: 8237798051097449357
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_9
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 791
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ecafefcb08de8930800000000000000
+      internalID: 4147489852099636456
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_10
+      rect:
+        serializedVersion: 2
+        x: 101
+        y: 733
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87b135e19773288b0800000000000000
+      internalID: -5151494030419092616
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_11
+      rect:
+        serializedVersion: 2
+        x: 366
+        y: 731
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: beb4ec95043ffac00800000000000000
+      internalID: 914216707089648619
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_12
+      rect:
+        serializedVersion: 2
+        x: 911
+        y: 735
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: daae41e8a21d843c0800000000000000
+      internalID: -4375017057287869779
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_13
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 673
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0e01cdcfbf49bc4d0800000000000000
+      internalID: -3113230907396583200
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_14
+      rect:
+        serializedVersion: 2
+        x: 241
+        y: 680
+        width: 8
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0f61230a735aec7f0800000000000000
+      internalID: -590352842809534736
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_15
+      rect:
+        serializedVersion: 2
+        x: 862
+        y: 673
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6088d4a135e0ddb70800000000000000
+      internalID: 8925305786604554246
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_16
+      rect:
+        serializedVersion: 2
+        x: 303
+        y: 663
+        width: 18
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 87d4d2d1d7a8b18c0800000000000000
+      internalID: -4027473171787723400
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_17
+      rect:
+        serializedVersion: 2
+        x: 713
+        y: 657
+        width: 13
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e072cb7b3257e8290800000000000000
+      internalID: -7886237101212293362
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_18
+      rect:
+        serializedVersion: 2
+        x: 26
+        y: 368
+        width: 351
+        height: 286
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 50f61f04c9e9223a0800000000000000
+      internalID: -6691611702377484539
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_19
+      rect:
+        serializedVersion: 2
+        x: 359
+        y: 600
+        width: 15
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 83aec7f021606ff90800000000000000
+      internalID: -6920337102769165768
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_20
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 585
+        width: 28
+        height: 32
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 822d440633ae18050800000000000000
+      internalID: 5801175301409264168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_21
+      rect:
+        serializedVersion: 2
+        x: 646
+        y: 373
+        width: 272
+        height: 276
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5171b080e6ca4fdb0800000000000000
+      internalID: -4758989317642447083
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_22
+      rect:
+        serializedVersion: 2
+        x: 896
+        y: 603
+        width: 17
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8bf9661d595f480e0800000000000000
+      internalID: -2268418288475791432
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_23
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 464
+        width: 88
+        height: 86
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 81fcd99227c75d0d0800000000000000
+      internalID: -3398673514014847208
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_24
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 507
+        width: 26
+        height: 38
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a7ed631c71227fc50800000000000000
+      internalID: 6698860456158092922
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_25
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 527
+        width: 14
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8c709c38347772890800000000000000
+      internalID: -7482881123995285560
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_26
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 511
+        width: 14
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a1e2a5205f3be6a40800000000000000
+      internalID: 5363422071132663322
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_27
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 439
+        width: 10
+        height: 16
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 95a1df2576adf9280800000000000000
+      internalID: -9034262190173119911
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_28
+      rect:
+        serializedVersion: 2
+        x: 372
+        y: 435
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: eac602fb13b990cb0800000000000000
+      internalID: -4897212481826427730
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_29
+      rect:
+        serializedVersion: 2
+        x: 906
+        y: 441
+        width: 13
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: da070b849b9fe1970800000000000000
+      internalID: 8727687702074388653
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_30
+      rect:
+        serializedVersion: 2
+        x: 159
+        y: 386
+        width: 9
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ad07753e58a5c4fb0800000000000000
+      internalID: -4662251983143997222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_31
+      rect:
+        serializedVersion: 2
+        x: 309
+        y: 375
+        width: 12
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f599d9f1c95a30470800000000000000
+      internalID: 8359707423293675871
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_32
+      rect:
+        serializedVersion: 2
+        x: 703
+        y: 375
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 7e404421f41a65d20800000000000000
+      internalID: 3266975940684809447
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_33
+      rect:
+        serializedVersion: 2
+        x: 856
+        y: 385
+        width: 10
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3b281a0474e3e3a20800000000000000
+      internalID: 3043938873896960691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_34
+      rect:
+        serializedVersion: 2
+        x: 6
+        y: 16
+        width: 371
+        height: 344
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e35dce727350523f0800000000000000
+      internalID: -926328413903596226
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_35
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 296
+        width: 35
+        height: 34
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35601f2840fbe9eb0800000000000000
+      internalID: -4711118134085351853
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_36
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 83
+        width: 256
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a81a0613ab42e28a0800000000000000
+      internalID: -6328080044298034806
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_37
+      rect:
+        serializedVersion: 2
+        x: 88
+        y: 239
+        width: 17
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c47ea66808c816310800000000000000
+      internalID: 1396551843100419916
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_38
+      rect:
+        serializedVersion: 2
+        x: 375
+        y: 219
+        width: 29
+        height: 37
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 04beba542fba211a0800000000000000
+      internalID: -6840215826983032000
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_39
+      rect:
+        serializedVersion: 2
+        x: 926
+        y: 235
+        width: 11
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5fc17a78345af720800000000000000
+      internalID: 2880707513206034271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_40
+      rect:
+        serializedVersion: 2
+        x: 627
+        y: 215
+        width: 14
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e31d755d171b37d90800000000000000
+      internalID: -7101137084964417218
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_41
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 142
+        width: 12
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 4613b980e198a86e0800000000000000
+      internalID: -1834503136113643164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_42
+      rect:
+        serializedVersion: 2
+        x: 364
+        y: 135
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ed9bb0b12959eef0800000000000000
+      internalID: -78433517268394520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_43
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 135
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 5b0daa9d826ada840800000000000000
+      internalID: 5237024636082507957
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_44
+      rect:
+        serializedVersion: 2
+        x: 903
+        y: 143
+        width: 10
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 737e8e4acddf2c560800000000000000
+      internalID: 7332702267413948215
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_45
+      rect:
+        serializedVersion: 2
+        x: 164
+        y: 95
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6cf884f40dee26170800000000000000
+      internalID: 8170355252454264774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_46
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 87
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9f4bf3c37fe672c80800000000000000
+      internalID: -8347581376161139463
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_47
+      rect:
+        serializedVersion: 2
+        x: 712
+        y: 93
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 668464111acf13d10800000000000000
+      internalID: 2103740269668485222
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: purple_orb_48
+      rect:
+        serializedVersion: 2
+        x: 852
+        y: 90
+        width: 13
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45e9b57b589f402c0800000000000000
+      internalID: -4466170577742487980
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,1430 @@
+fileFormatVersion: 2
+guid: be7a7990a3ec54e5b93f36727114460f
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -6020156628696418165
+    second: Blue_orb_0
+  - first:
+      213: 1074468068198554321
+    second: Blue_orb_1
+  - first:
+      213: -1151950736065463312
+    second: Blue_orb_2
+  - first:
+      213: -3844536082485189706
+    second: Blue_orb_3
+  - first:
+      213: 4847349189578401114
+    second: Blue_orb_4
+  - first:
+      213: 8794462405418755959
+    second: Blue_orb_5
+  - first:
+      213: -3276339213346143077
+    second: Blue_orb_6
+  - first:
+      213: 1560082271151645843
+    second: Blue_orb_7
+  - first:
+      213: -4308884239836169301
+    second: Blue_orb_8
+  - first:
+      213: 537635042034483918
+    second: Blue_orb_9
+  - first:
+      213: -2215222485973261329
+    second: Blue_orb_10
+  - first:
+      213: -4028748860827000018
+    second: Blue_orb_11
+  - first:
+      213: -8970201827240294085
+    second: Blue_orb_12
+  - first:
+      213: 7202777445394486573
+    second: Blue_orb_13
+  - first:
+      213: 7674461835040066552
+    second: Blue_orb_14
+  - first:
+      213: -1910614673504185297
+    second: Blue_orb_15
+  - first:
+      213: -2921876461462278894
+    second: Blue_orb_16
+  - first:
+      213: -7004850174010033718
+    second: Blue_orb_17
+  - first:
+      213: 7127399042205566086
+    second: Blue_orb_18
+  - first:
+      213: 1422453492546475811
+    second: Blue_orb_19
+  - first:
+      213: 6695423229329771029
+    second: Blue_orb_20
+  - first:
+      213: 7164385168202602630
+    second: Blue_orb_21
+  - first:
+      213: -7495305975413778376
+    second: Blue_orb_22
+  - first:
+      213: -2411460338161203358
+    second: Blue_orb_23
+  - first:
+      213: -3986716042733499119
+    second: Blue_orb_24
+  - first:
+      213: -1647869974090788251
+    second: Blue_orb_25
+  - first:
+      213: -304725280680823754
+    second: Blue_orb_26
+  - first:
+      213: -2851555031270550190
+    second: Blue_orb_27
+  - first:
+      213: 7333351648618574450
+    second: Blue_orb_28
+  - first:
+      213: -5728143537954924385
+    second: Blue_orb_29
+  - first:
+      213: -1025012884469429646
+    second: Blue_orb_30
+  - first:
+      213: -1920865109082799684
+    second: Blue_orb_31
+  - first:
+      213: -2656038684487063314
+    second: Blue_orb_32
+  - first:
+      213: -6669692922990799238
+    second: Blue_orb_33
+  - first:
+      213: -7895774237541707197
+    second: Blue_orb_34
+  - first:
+      213: -3640565478506826271
+    second: Blue_orb_35
+  - first:
+      213: -1196455908189417593
+    second: Blue_orb_36
+  - first:
+      213: 1834420829829682464
+    second: Blue_orb_37
+  - first:
+      213: 2181378457658576617
+    second: Blue_orb_38
+  - first:
+      213: -8364807847114361276
+    second: Blue_orb_39
+  - first:
+      213: 2126528483307209495
+    second: Blue_orb_40
+  - first:
+      213: 8865075969397453345
+    second: Blue_orb_41
+  - first:
+      213: 1252382989384529404
+    second: Blue_orb_42
+  - first:
+      213: 8020926960404940089
+    second: Blue_orb_43
+  - first:
+      213: -4647267365168483927
+    second: Blue_orb_44
+  - first:
+      213: -6962311987923673187
+    second: Blue_orb_45
+  - first:
+      213: 2251846256940534170
+    second: Blue_orb_46
+  - first:
+      213: -4475418508853156167
+    second: Blue_orb_47
+  - first:
+      213: -182990902232332977
+    second: Blue_orb_48
+  - first:
+      213: 3316049577466937171
+    second: Blue_orb_49
+  - first:
+      213: -2031311152758682273
+    second: Blue_orb_50
+  - first:
+      213: 4516037749344164078
+    second: Blue_orb_51
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Blue_orb_0
+      rect:
+        serializedVersion: 2
+        x: 3
+        y: 0
+        width: 614
+        height: 1024
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b88365e317b147ca0800000000000000
+      internalID: -6020156628696418165
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_1
+      rect:
+        serializedVersion: 2
+        x: 280
+        y: 940
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1da9977e30749ee00800000000000000
+      internalID: 1074468068198554321
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_2
+      rect:
+        serializedVersion: 2
+        x: 630
+        y: 640
+        width: 393
+        height: 384
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 0fb711aa8e27300f0800000000000000
+      internalID: -1151950736065463312
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_3
+      rect:
+        serializedVersion: 2
+        x: 741
+        y: 951
+        width: 11
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6b36c4d5dc675aac0800000000000000
+      internalID: -3844536082485189706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_4
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 943
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a552913d76e354340800000000000000
+      internalID: 4847349189578401114
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_5
+      rect:
+        serializedVersion: 2
+        x: 654
+        y: 888
+        width: 11
+        height: 17
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 777238176f43c0a70800000000000000
+      internalID: 8794462405418755959
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_6
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 832
+        width: 10
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b9402d028da1882d0800000000000000
+      internalID: -3276339213346143077
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_7
+      rect:
+        serializedVersion: 2
+        x: 633
+        y: 823
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 394e0685f8686a510800000000000000
+      internalID: 1560082271151645843
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_8
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 833
+        width: 7
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: bab39420d94c334c0800000000000000
+      internalID: -4308884239836169301
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_9
+      rect:
+        serializedVersion: 2
+        x: 90
+        y: 781
+        width: 9
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ec28443e830167700800000000000000
+      internalID: 537635042034483918
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_10
+      rect:
+        serializedVersion: 2
+        x: 385
+        y: 764
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: fe32b11c2e2f141e0800000000000000
+      internalID: -2215222485973261329
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_11
+      rect:
+        serializedVersion: 2
+        x: 645
+        y: 757
+        width: 7
+        height: 7
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e23a52d91420718c0800000000000000
+      internalID: -4028748860827000018
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_12
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 762
+        width: 10
+        height: 8
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: b3948cbd6f0738380800000000000000
+      internalID: -8970201827240294085
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_13
+      rect:
+        serializedVersion: 2
+        x: 182
+        y: 671
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d251fe4bce765f360800000000000000
+      internalID: 7202777445394486573
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_14
+      rect:
+        serializedVersion: 2
+        x: 302
+        y: 676
+        width: 11
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8fb0bdfb06a218a60800000000000000
+      internalID: 7674461835040066552
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_15
+      rect:
+        serializedVersion: 2
+        x: 721
+        y: 672
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f24522bc3122c75e0800000000000000
+      internalID: -1910614673504185297
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_16
+      rect:
+        serializedVersion: 2
+        x: 855
+        y: 672
+        width: 10
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 21d27fcc6d86377d0800000000000000
+      internalID: -2921876461462278894
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_17
+      rect:
+        serializedVersion: 2
+        x: 283
+        y: 647
+        width: 8
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ac97c4941e5c9ce90800000000000000
+      internalID: -7004850174010033718
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_18
+      rect:
+        serializedVersion: 2
+        x: 815
+        y: 647
+        width: 13
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6844f139aab99e260800000000000000
+      internalID: 7127399042205566086
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_19
+      rect:
+        serializedVersion: 2
+        x: 119
+        y: 391
+        width: 250
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 3271fbc3ae19db310800000000000000
+      internalID: 1422453492546475811
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_20
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 551
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 51a891504fbeaec50800000000000000
+      internalID: 6695423229329771029
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_21
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 549
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 6881bc81a520d6360800000000000000
+      internalID: 7164385168202602630
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_22
+      rect:
+        serializedVersion: 2
+        x: 655
+        y: 376
+        width: 250
+        height: 265
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 838599c5de25bf790800000000000000
+      internalID: -7495305975413778376
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_23
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 336
+        width: 73
+        height: 235
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 26745f15995c88ed0800000000000000
+      internalID: -2411460338161203358
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_24
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 535
+        width: 18
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 11dc484b1e65ca8c0800000000000000
+      internalID: -3986716042733499119
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_25
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 479
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 56259464df69129e0800000000000000
+      internalID: -1647869974090788251
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_26
+      rect:
+        serializedVersion: 2
+        x: 637
+        y: 474
+        width: 12
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 63430f2c8f565cbf0800000000000000
+      internalID: -304725280680823754
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_27
+      rect:
+        serializedVersion: 2
+        x: 921
+        y: 467
+        width: 7
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 25514a7aecd3d68d0800000000000000
+      internalID: -2851555031270550190
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_28
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 464
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 2727fec787c45c560800000000000000
+      internalID: 7333351648618574450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_29
+      rect:
+        serializedVersion: 2
+        x: 311
+        y: 383
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f985fbd1dcb8180b0800000000000000
+      internalID: -5728143537954924385
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_30
+      rect:
+        serializedVersion: 2
+        x: 857
+        y: 388
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 27a400b563c66c1f0800000000000000
+      internalID: -1025012884469429646
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_31
+      rect:
+        serializedVersion: 2
+        x: 183
+        y: 376
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cb18da74c57b755e0800000000000000
+      internalID: -1920865109082799684
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_32
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 367
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8e37583ead32bd0800000000000000
+      internalID: -2656038684487063314
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_33
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 373
+        width: 9
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a765234cf9d7073a0800000000000000
+      internalID: -6669692922990799238
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_34
+      rect:
+        serializedVersion: 2
+        x: 279
+        y: 360
+        width: 9
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 34255a02a239c6290800000000000000
+      internalID: -7895774237541707197
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_35
+      rect:
+        serializedVersion: 2
+        x: 823
+        y: 351
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 1e5fc006cfc1a7dc0800000000000000
+      internalID: -3640565478506826271
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_36
+      rect:
+        serializedVersion: 2
+        x: 118
+        y: 102
+        width: 251
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 78fc3fac0b5556fe0800000000000000
+      internalID: -1196455908189417593
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_37
+      rect:
+        serializedVersion: 2
+        x: 635
+        y: 3
+        width: 310
+        height: 349
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 025539a860c257910800000000000000
+      internalID: 1834420829829682464
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_38
+      rect:
+        serializedVersion: 2
+        x: 650
+        y: 311
+        width: 13
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9eecd695620d54e10800000000000000
+      internalID: 2181378457658576617
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_39
+      rect:
+        serializedVersion: 2
+        x: 379
+        y: 265
+        width: 14
+        height: 13
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 446395ae49b3aeb80800000000000000
+      internalID: -8364807847114361276
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_40
+      rect:
+        serializedVersion: 2
+        x: 919
+        y: 107
+        width: 105
+        height: 171
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 713c6448362f28d10800000000000000
+      internalID: 2126528483307209495
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_41
+      rect:
+        serializedVersion: 2
+        x: 95
+        y: 247
+        width: 18
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 12279ceff93170b70800000000000000
+      internalID: 8865075969397453345
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_42
+      rect:
+        serializedVersion: 2
+        x: 631
+        y: 247
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: cf5b10581bb516110800000000000000
+      internalID: 1252382989384529404
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_43
+      rect:
+        serializedVersion: 2
+        x: 383
+        y: 202
+        width: 11
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9354a44e29e005f60800000000000000
+      internalID: 8020926960404940089
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_44
+      rect:
+        serializedVersion: 2
+        x: 103
+        y: 183
+        width: 10
+        height: 11
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9a1fdd224f6918fb0800000000000000
+      internalID: -4647267365168483927
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_45
+      rect:
+        serializedVersion: 2
+        x: 639
+        y: 175
+        width: 10
+        height: 10
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: d9f9d588226e06f90800000000000000
+      internalID: -6962311987923673187
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_46
+      rect:
+        serializedVersion: 2
+        x: 920
+        y: 177
+        width: 9
+        height: 15
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: a99cbb96d3a204f10800000000000000
+      internalID: 2251846256940534170
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_47
+      rect:
+        serializedVersion: 2
+        x: 325
+        y: 96
+        width: 12
+        height: 12
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b66996f39e14e1c0800000000000000
+      internalID: -4475418508853156167
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_48
+      rect:
+        serializedVersion: 2
+        x: 711
+        y: 95
+        width: 10
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f4540537eb2e57df0800000000000000
+      internalID: -182990902232332977
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_49
+      rect:
+        serializedVersion: 2
+        x: 176
+        y: 84
+        width: 6
+        height: 6
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 35f30828589f40e20800000000000000
+      internalID: 3316049577466937171
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_50
+      rect:
+        serializedVersion: 2
+        x: 832
+        y: 80
+        width: 15
+        height: 14
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: f5d8787d4455fc3e0800000000000000
+      internalID: -2031311152758682273
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Blue_orb_51
+      rect:
+        serializedVersion: 2
+        x: 278
+        y: 64
+        width: 11
+        height: 9
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ee8d9e1f7603cae30800000000000000
+      internalID: 4516037749344164078
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable: {}
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
