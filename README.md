@@ -6,9 +6,9 @@ Woodland Wander is a 2D side-scrolling platformer built in **Unity and C#**. Pla
 
 I built this project to bring gameplay programming and character animation together. I drew Willow and her animation sprite sheet by hand, then brought her into Unity with movement, jumping, collectibles, sound, and a complete win/lose game loop.
 
-[![Willow exploring Elderwood](woodland-gameplay.jpg)](woodland-gameplay.mp4)
+https://github.com/user-attachments/assets/694b04b4-be1e-430b-81f8-817a0c4857c7
 
-**[Watch the gameplay video](woodland-gameplay.mp4)** · [Explore the character sprite sheet](Spritesheet-complete.png) · [Read the game design document](Woodland%20Wander_%20Game%20Development%20Document.pdf)
+**[Download silent gameplay](https://github.com/srishtirai/WoodlandWander/raw/refs/heads/main/woodland-gameplay.mp4)** · [Explore the character sprite sheet](Spritesheet-complete.png) · [Read the game design document](Woodland%20Wander_%20Game%20Development%20Document.pdf)
 
 ## The adventure
 
